@@ -1,0 +1,10 @@
+title: Christmas Town Outfits Everywhere
+originalAuthor: sora10pls
+description: Changes (almost) every instance of Sora, Donald, and Goofy to instead wear their Christmas Town outfits. Inspired by dallin1016's "Xmas-Sora-Everywhere" mod.
+assets:
+- name: 00objentry.bin
+  method: listpatch
+  type: List
+  source:
+  - name: objentrylist.yml
+    type: objentry
